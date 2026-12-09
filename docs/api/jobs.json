@@ -1,5 +1,27 @@
 [
   {
+    "id": "7fab05ea9eaf302ee763ed7d47a945383b1f6e4abef4e9dc8cb1e0640c4b865f",
+    "company": "Waymo",
+    "role_title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "raw_description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Waymo is an autonomous driving technology company with the mission to be the world&#39;s most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver\u2014The World&#39;s Most Experienced Driver\u2122\u2014to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo\u2019s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Software Engineering builds&amp;nbsp;the brains of&amp;nbsp;Waymo&#39;s fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you\u2019re a software engineer or researcher who\u2019s curious and passionate about Level 4 autonomous driving, we&#39;d like to meet you.&amp;nbsp;&lt;/p&gt; &lt;p&gt;Waymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;You will:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Analyze real-world and simulated parking-lot pullover behavior to identify modeling opportunities.&lt;/li&gt; &lt;li&gt;Build or refine data curation, labeling needed to support scalable ML training.&lt;/li&gt; &lt;li&gt;Post-train ML models.&lt;/li&gt; &lt;li&gt;[optional] Collaborate closely with motion planning engineers to integrate fine-tuned models into production Planner.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;You have:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Currently pursuing a Bachelor&#39;s or Master&#39;s degree in Software engineering or similar degrees.&lt;/li&gt; &lt;li&gt;Software engineering experience.&lt;/li&gt; &lt;li&gt;Proficient in C++ and Python.&lt;/li&gt; &lt;li&gt;Hands-on experience training and evaluating machine learning models.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;We prefer:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Experience with reinforcement learning, RLFT/RLHF fine-tuning, imitation learning, or multimodal foundation models (VLMs).&lt;/li&gt; &lt;li&gt;Background in autonomous driving, robotics motion planning, or closed-loop training.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;div&gt;The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company\u2019s generous benefits programs, subject to eligibility requirements.&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Hourly Bachelors Pay&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$60&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$60 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;div&gt;The expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company\u2019s generous benefits programs, subject to eligibility requirements.&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Hourly Masters Pay&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$70&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$70 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;",
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+    "location": "Mountain View, California",
+    "remote_flag": false,
+    "posted_date": "2026-12-08 15:02:42-05:00",
+    "first_seen_at": null,
+    "last_seen_at": null,
+    "cycle": "summer_2027",
+    "track": "ai_product",
+    "mba_evidence": null,
+    "mba_preference": "mba_unknown",
+    "sponsorship_flag": "unknown",
+    "deadline": null,
+    "tier": "Broad",
+    "status": "open",
+    "closed_reason": null,
+    "my_status": "none"
+  },
+  {
     "id": "3a1c139460dbe1d20029915d514c60b2670421306295dacc3d66e1b9e6c4b969",
     "company": "MongoDB",
     "role_title": "2027 - AI and People Transformation Intern, NYC",
